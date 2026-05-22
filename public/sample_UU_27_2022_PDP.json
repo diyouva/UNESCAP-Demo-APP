@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "text": "Undang-Undang Republik Indonesia Nomor 27 Tahun 2022 Tentang Pelindungan Data Pribadi",
+    "tags": ["judul", "identitas_uu", "pelindungan_data_pribadi"]
+  },
+  {
+    "id": 2,
+    "text": "Menimbang (a): bahwa pelindungan data pribadi merupakan salah satu hak asasi manusia yang merupakan bagian dari pelindungan diri pribadi maka perlu diberikan landasan hukum untuk memberikan keamanan atas data pribadi, berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+    "tags": ["konsiderans", "hak_asasi_manusia", "dasar_hukum", "keamanan_data"]
+  },
+  {
+    "id": 3,
+    "text": "Menimbang (b): bahwa pelindungan data pribadi ditujukan untuk menjamin hak warga negara atas pelindungan diri pribadi dan menumbuhkan kesadaran masyarakat serta menjamin pengakuan dan penghormatan atas pentingnya pelindungan data pribadi.",
+    "tags": ["konsiderans", "hak_warga_negara", "kesadaran_masyarakat", "pengakuan_penghormatan"]
+  },
+  {
+    "id": 4,
+    "text": "Menimbang (c): bahwa pengaturan data pribadi saat ini terdapat di dalam beberapa peraturan perundang-undangan maka untuk meningkatkan efektivitas dalam pelaksanaan pelindungan data pribadi diperlukan pengaturan mengenai pelindungan data pribadi dalam suatu undang-undang.",
+    "tags": ["konsiderans", "efektivitas", "kodifikasi_hukum", "peraturan_perundangan"]
+  },
+  {
+    "id": 5,
+    "text": "Menimbang (d): bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Pelindungan Data Pribadi.",
+    "tags": ["konsiderans", "pembentukan_uu"]
+  },
+  {
+    "id": 6,
+    "text": "Mengingat: Pasal 5 ayat (1), Pasal 20, Pasal 28G ayat (1), Pasal 28H ayat (4), dan Pasal 28J Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+    "tags": ["dasar_hukum", "UUD_1945", "pasal_konstitusi"]
+  },
+  {
+    "id": 7,
+    "text": "BAB I - KETENTUAN UMUM. Pasal 1 (1): Data Pribadi adalah data tentang orang perseorangan yang teridentifikasi atau dapat diidentifikasi secara tersendiri atau dikombinasi dengan informasi lainnya baik secara langsung maupun tidak langsung melalui sistem elektronik atau nonelektronik.",
+    "tags": ["ketentuan_umum", "definisi", "data_pribadi", "identifikasi"]
+  },
+  {
+    "id": 8,
+    "text": "Pasal 1 (2): Pelindungan Data Pribadi adalah keseluruhan upaya untuk melindungi Data Pribadi dalam rangkaian pemrosesan Data Pribadi guna menjamin hak konstitusional subjek Data Pribadi.",
+    "tags": ["ketentuan_umum", "definisi", "pelindungan_data_pribadi", "hak_konstitusional"]
+  },
+  {
+    "id": 9,
+    "text": "Pasal 1 (3): Informasi adalah keterangan, pernyataan, gagasan, dan tanda-tanda yang mengandung nilai, makna, dan pesan, baik data, fakta, maupun penjelasannya yang dapat dilihat, didengar, dan dibaca yang disajikan dalam berbagai kemasan dan format sesuai dengan perkembangan teknologi informasi dan komunikasi secara elektronik ataupun nonelektronik.",
+    "tags": ["ketentuan_umum", "definisi", "informasi", "teknologi_informasi"]
+  },
+  {
+    "id": 10,
+    "text": "Pasal 1 (4): Pengendali Data Pribadi adalah setiap orang, badan publik, dan organisasi internasional yang bertindak sendiri-sendiri atau bersama-sama dalam menentukan tujuan dan melakukan kendali pemrosesan Data Pribadi.",
+    "tags": ["ketentuan_umum", "definisi", "pengendali_data_pribadi", "pemrosesan"]
+  },
+  {
+    "id": 11,
+    "text": "Pasal 1 (5): Prosesor Data Pribadi adalah setiap orang, badan publik, dan organisasi internasional yang bertindak sendiri-sendiri atau bersama-sama dalam melakukan pemrosesan Data Pribadi atas nama Pengendali Data Pribadi.",
+    "tags": ["ketentuan_umum", "definisi", "prosesor_data_pribadi", "pemrosesan"]
+  },
+  {
+    "id": 12,
+    "text": "Pasal 1 (6): Subjek Data Pribadi adalah orang perseorangan yang pada dirinya melekat Data Pribadi.",
+    "tags": ["ketentuan_umum", "definisi", "subjek_data_pribadi"]
+  },
+  {
+    "id": 13,
+    "text": "Pasal 1 (7–8): Setiap Orang adalah orang perseorangan atau korporasi. Korporasi adalah kumpulan orang dan/atau kekayaan yang terorganisasi baik yang berbadan hukum maupun tidak berbadan hukum.",
+    "tags": ["ketentuan_umum", "definisi", "korporasi", "subjek_hukum"]
+  },
+  {
+    "id": 14,
+    "text": "Pasal 1 (9): Badan Publik adalah lembaga eksekutif, legislatif, yudikatif, dan badan lain yang fungsi dan tugas pokoknya berkaitan dengan penyelenggaraan negara, yang sebagian atau seluruh dananya bersumber dari APBN dan/atau APBD, atau organisasi nonpemerintah sepanjang sebagian atau seluruh dananya bersumber dari APBN/APBD, sumbangan masyarakat, dan/atau luar negeri.",
+    "tags": ["ketentuan_umum", "definisi", "badan_publik", "penyelenggaraan_negara"]
+  },
+  {
+    "id": 15,
+    "text": "Pasal 1 (10–11): Organisasi Internasional adalah organisasi yang diakui sebagai subjek hukum internasional dan mempunyai kapasitas untuk membuat perjanjian internasional. Pemerintah Pusat yang selanjutnya disebut Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia.",
+    "tags": ["ketentuan_umum", "definisi", "organisasi_internasional", "pemerintah_pusat"]
+  },
+  {
+    "id": 16,
+    "text": "Pasal 2 (1): Undang-Undang ini berlaku untuk Setiap Orang, Badan Publik, dan Organisasi Internasional yang melakukan perbuatan hukum sebagaimana diatur dalam Undang-Undang ini: (a) yang berada di wilayah hukum Negara Republik Indonesia; dan (b) di luar wilayah hukum Negara Republik Indonesia yang memiliki akibat hukum di wilayah RI dan/atau bagi warga negara Indonesia di luar negeri.",
+    "tags": ["ruang_lingkup", "yurisdiksi", "ekstrateritorial", "subjek_hukum"]
+  },
+  {
+    "id": 17,
+    "text": "Pasal 2 (2): Undang-Undang ini tidak berlaku untuk pemrosesan Data Pribadi oleh orang perseorangan dalam kegiatan pribadi atau rumah tangga.",
+    "tags": ["pengecualian", "kegiatan_pribadi", "rumah_tangga", "ruang_lingkup"]
+  },
+  {
+    "id": 18,
+    "text": "BAB II - ASAS. Pasal 3: Undang-Undang ini berasaskan: (a) pelindungan; (b) kepastian hukum; (c) kepentingan umum; (d) kemanfaatan; (e) kehati-hatian; (f) keseimbangan; (g) pertanggungjawaban; dan (h) kerahasiaan.",
+    "tags": ["asas", "prinsip_hukum", "kepastian_hukum", "pertanggungjawaban", "kerahasiaan"]
+  },
+  {
+    "id": 19,
+    "text": "BAB III - JENIS DATA PRIBADI. Pasal 4 (1–2): Data Pribadi terdiri atas Data Pribadi yang bersifat spesifik dan umum. Data Pribadi spesifik meliputi: data dan informasi kesehatan; data biometrik; data genetika; catatan kejahatan; data anak; data keuangan pribadi; dan/atau data lainnya sesuai peraturan perundang-undangan.",
+    "tags": ["jenis_data", "data_spesifik", "kesehatan", "biometrik", "genetika", "data_anak", "keuangan"]
+  },
+  {
+    "id": 20,
+    "text": "Pasal 4 (3): Data Pribadi yang bersifat umum meliputi: nama lengkap; jenis kelamin; kewarganegaraan; agama; status perkawinan; dan/atau Data Pribadi yang dikombinasikan untuk mengidentifikasi seseorang.",
+    "tags": ["jenis_data", "data_umum", "identitas", "kewarganegaraan", "agama"]
+  },
+  {
+    "id": 21,
+    "text": "BAB IV - HAK SUBJEK DATA PRIBADI. Pasal 5: Subjek Data Pribadi berhak mendapatkan Informasi tentang kejelasan identitas, dasar kepentingan hukum, tujuan permintaan dan penggunaan Data Pribadi, dan akuntabilitas pihak yang meminta Data Pribadi.",
+    "tags": ["hak_subjek", "transparansi", "informasi", "akuntabilitas"]
+  },
+  {
+    "id": 22,
+    "text": "Pasal 6: Subjek Data Pribadi berhak melengkapi, memperbarui, dan/atau memperbaiki kesalahan dan/atau ketidakakuratan Data Pribadi tentang dirinya sesuai dengan tujuan pemrosesan Data Pribadi.",
+    "tags": ["hak_subjek", "hak_koreksi", "akurasi_data"]
+  },
+  {
+    "id": 23,
+    "text": "Pasal 7: Subjek Data Pribadi berhak mendapatkan akses dan memperoleh salinan Data Pribadi tentang dirinya sesuai dengan ketentuan peraturan perundang-undangan.",
+    "tags": ["hak_subjek", "hak_akses", "salinan_data"]
+  },
+  {
+    "id": 24,
+    "text": "Pasal 8: Subjek Data Pribadi berhak untuk mengakhiri pemrosesan, menghapus, dan/atau memusnahkan Data Pribadi tentang dirinya sesuai dengan ketentuan peraturan perundang-undangan.",
+    "tags": ["hak_subjek", "hak_penghapusan", "right_to_erasure", "pemusnahan_data"]
+  },
+  {
+    "id": 25,
+    "text": "Pasal 9: Subjek Data Pribadi berhak menarik kembali persetujuan pemrosesan Data Pribadi tentang dirinya yang telah diberikan kepada Pengendali Data Pribadi.",
+    "tags": ["hak_subjek", "penarikan_persetujuan", "consent_withdrawal"]
+  },
+  {
+    "id": 26,
+    "text": "Pasal 10 (1–2): Subjek Data Pribadi berhak mengajukan keberatan atas tindakan pengambilan keputusan yang hanya didasarkan pada pemrosesan secara otomatis, termasuk pemrofilan, yang menimbulkan akibat hukum atau berdampak signifikan pada Subjek Data Pribadi. Ketentuan lebih lanjut diatur dalam Peraturan Pemerintah.",
+    "tags": ["hak_subjek", "automated_decision_making", "profiling", "hak_keberatan"]
+  },
+  {
+    "id": 27,
+    "text": "Pasal 11: Subjek Data Pribadi berhak menunda atau membatasi pemrosesan Data Pribadi secara proporsional sesuai dengan tujuan pemrosesan Data Pribadi.",
+    "tags": ["hak_subjek", "pembatasan_pemrosesan", "hak_menunda"]
+  },
+  {
+    "id": 28,
+    "text": "Pasal 12 (1–2): Subjek Data Pribadi berhak menggugat dan menerima ganti rugi atas pelanggaran pemrosesan Data Pribadi tentang dirinya sesuai dengan ketentuan peraturan perundang-undangan. Ketentuan lebih lanjut diatur dalam Peraturan Pemerintah.",
+    "tags": ["hak_subjek", "ganti_rugi", "gugatan", "pelanggaran_pemrosesan"]
+  },
+  {
+    "id": 29,
+    "text": "Pasal 13 (1–3): Subjek Data Pribadi berhak mendapatkan dan/atau menggunakan Data Pribadi tentang dirinya dari Pengendali Data Pribadi dalam format yang lazim digunakan atau dapat dibaca oleh sistem elektronik. Subjek juga berhak mengirimkan Data Pribadi ke Pengendali Data Pribadi lainnya sepanjang sistem saling berkomunikasi secara aman. Ketentuan lebih lanjut diatur dalam Peraturan Pemerintah.",
+    "tags": ["hak_subjek", "portabilitas_data", "data_portability", "interoperabilitas"]
+  },
+  {
+    "id": 30,
+    "text": "Pasal 14: Pelaksanaan hak Subjek Data Pribadi sebagaimana dimaksud dalam Pasal 6 sampai dengan Pasal 11 diajukan melalui permohonan tercatat yang disampaikan secara elektronik atau nonelektronik kepada Pengendali Data Pribadi.",
+    "tags": ["hak_subjek", "prosedur_permohonan", "mekanisme_pengajuan"]
+  },
+  {
+    "id": 31,
+    "text": "Pasal 15 (1–2): Hak-hak Subjek Data Pribadi (Pasal 8, 9, 10 ayat (1), 11, dan 13 ayat (1) dan (2)) dikecualikan untuk: (a) kepentingan pertahanan dan keamanan nasional; (b) kepentingan proses penegakan hukum; (c) kepentingan umum dalam rangka penyelenggaraan negara; (d) kepentingan pengawasan sektor jasa keuangan, moneter, sistem pembayaran, dan stabilitas sistem keuangan; atau (e) kepentingan statistik dan penelitian ilmiah. Pengecualian dilaksanakan hanya dalam rangka pelaksanaan ketentuan Undang-Undang.",
+    "tags": ["pengecualian_hak", "keamanan_nasional", "penegakan_hukum", "kepentingan_umum", "penelitian_ilmiah"]
+  },
+  {
+    "id": 32,
+    "text": "BAB V - PEMROSESAN DATA PRIBADI. Pasal 16 (1): Pemrosesan Data Pribadi meliputi: (a) pemerolehan dan pengumpulan; (b) pengolahan dan penganalisisan; (c) penyimpanan; (d) perbaikan dan pembaruan; (e) penampilan, pengumuman, transfer, penyebarluasan, atau pengungkapan; dan/atau (f) penghapusan atau pemusnahan.",
+    "tags": ["pemrosesan", "siklus_data", "pengumpulan", "penyimpanan", "penghapusan"]
+  },
+  {
+    "id": 33,
+    "text": "Pasal 16 (2): Pemrosesan Data Pribadi dilakukan sesuai dengan prinsip Pelindungan Data Pribadi meliputi: terbatas dan spesifik, sah secara hukum, transparan; sesuai tujuan; menjamin hak Subjek; akurat, lengkap, tidak menyesatkan, mutakhir; melindungi keamanan dari akses/pengungkapan/pengubahan tidak sah; memberitahukan tujuan dan kegagalan pelindungan; dimusnahkan setelah masa retensi; dan dilakukan secara bertanggung jawab.",
+    "tags": ["prinsip_pemrosesan", "akurasi", "keamanan_data", "transparansi", "akuntabilitas"]
+  },
+  {
+    "id": 34,
+    "text": "Pasal 17 (1–2): Pemasangan alat pemroses atau pengolah data visual di tempat umum dan/atau fasilitas pelayanan publik dilakukan untuk tujuan keamanan, pencegahan bencana, dan/atau penyelenggaraan lalu lintas; harus menampilkan informasi pada area yang dipasang alat; dan tidak digunakan untuk mengidentifikasi seseorang. Pengecualian berlaku untuk pencegahan tindak pidana dan proses penegakan hukum.",
+    "tags": ["data_visual", "kamera_pengawas", "ruang_publik", "pengecualian", "penegakan_hukum"]
+  },
+  {
+    "id": 35,
+    "text": "Pasal 18 (1–2): Pemrosesan Data Pribadi dapat dilakukan oleh 2 (dua) atau lebih Pengendali Data Pribadi, dengan syarat minimal: terdapat perjanjian yang memuat peran dan tanggung jawab; terdapat tujuan yang saling berkaitan; dan terdapat narahubung yang ditunjuk bersama.",
+    "tags": ["pemrosesan_bersama", "joint_controller", "perjanjian", "narahubung"]
+  },
+  {
+    "id": 36,
+    "text": "BAB VI - KEWAJIBAN PENGENDALI DAN PROSESOR DATA PRIBADI. Pasal 19: Pengendali Data Pribadi dan Prosesor Data Pribadi meliputi: (a) Setiap Orang; (b) Badan Publik; dan (c) Organisasi Internasional.",
+    "tags": ["kewajiban", "pengendali", "prosesor", "subjek_hukum"]
+  },
+  {
+    "id": 37,
+    "text": "Pasal 20 (1–2): Pengendali Data Pribadi wajib memiliki dasar pemrosesan Data Pribadi. Dasar pemrosesan meliputi: (a) persetujuan eksplisit; (b) pemenuhan kewajiban perjanjian; (c) kewajiban hukum; (d) perlindungan kepentingan vital; (e) kepentingan umum/pelayanan publik; dan/atau (f) kepentingan sah lainnya.",
+    "tags": ["dasar_pemrosesan", "legal_basis", "persetujuan", "kewajiban_hukum", "kepentingan_umum"]
+  },
+  {
+    "id": 38,
+    "text": "Pasal 21 (1–2): Dalam hal pemrosesan berdasarkan persetujuan, Pengendali wajib menyampaikan informasi mengenai: legalitas; tujuan; jenis dan relevansi data; jangka waktu retensi; rincian informasi yang dikumpulkan; jangka waktu pemrosesan; dan hak Subjek Data Pribadi. Jika ada perubahan informasi, Pengendali wajib memberitahukan kepada Subjek sebelum perubahan terjadi.",
+    "tags": ["kewajiban_informasi", "transparansi", "persetujuan", "pemberitahuan"]
+  },
+  {
+    "id": 39,
+    "text": "Pasal 22 (1–5): Persetujuan pemrosesan Data Pribadi dilakukan melalui persetujuan tertulis atau terekam, secara elektronik atau nonelektronik, dan mempunyai kekuatan hukum yang sama. Jika memuat tujuan lain, permintaan persetujuan harus dapat dibedakan, mudah diakses, dan menggunakan bahasa sederhana. Persetujuan yang tidak memenuhi ketentuan dinyatakan batal demi hukum.",
+    "tags": ["persetujuan", "consent", "syarat_persetujuan", "batal_demi_hukum"]
+  },
+  {
+    "id": 40,
+    "text": "Pasal 23: Klausul perjanjian yang di dalamnya terdapat permintaan pemrosesan Data Pribadi yang tidak memuat persetujuan yang sah secara eksplisit dari Subjek Data Pribadi dinyatakan batal demi hukum.",
+    "tags": ["persetujuan", "klausul_perjanjian", "batal_demi_hukum", "eksplisit"]
+  },
+  {
+    "id": 41,
+    "text": "Pasal 24: Dalam melakukan pemrosesan Data Pribadi, Pengendali Data Pribadi wajib menunjukkan bukti persetujuan yang telah diberikan oleh Subjek Data Pribadi.",
+    "tags": ["pembuktian_persetujuan", "kewajiban", "bukti", "akuntabilitas"]
+  },
+  {
+    "id": 42,
+    "text": "Pasal 25 (1–2): Pemrosesan Data Pribadi anak diselenggarakan secara khusus dan wajib mendapat persetujuan dari orang tua dan/atau wali anak sesuai dengan ketentuan peraturan perundang-undangan.",
+    "tags": ["data_anak", "perlindungan_anak", "persetujuan_orang_tua", "khusus"]
+  },
+  {
+    "id": 43,
+    "text": "Pasal 26 (1–3): Pemrosesan Data Pribadi penyandang disabilitas diselenggarakan secara khusus dan dilakukan melalui komunikasi dengan cara tertentu. Wajib mendapat persetujuan dari penyandang disabilitas dan/atau walinya.",
+    "tags": ["disabilitas", "perlindungan_khusus", "persetujuan", "aksesibilitas"]
+  },
+  {
+    "id": 44,
+    "text": "Pasal 27: Pengendali Data Pribadi wajib melakukan pemrosesan Data Pribadi secara terbatas dan spesifik, sah secara hukum, dan transparan.",
+    "tags": ["kewajiban", "prinsip_pemrosesan", "transparansi", "legalitas", "spesifik"]
+  },
+  {
+    "id": 45,
+    "text": "Pasal 28: Pengendali Data Pribadi wajib melakukan pemrosesan Data Pribadi sesuai dengan tujuan pemrosesan Data Pribadi.",
+    "tags": ["kewajiban", "pembatasan_tujuan", "purpose_limitation"]
+  },
+  {
+    "id": 46,
+    "text": "Pasal 29 (1–2): Pengendali Data Pribadi wajib memastikan akurasi, kelengkapan, dan konsistensi Data Pribadi sesuai ketentuan peraturan perundang-undangan, dan wajib melakukan verifikasi.",
+    "tags": ["kewajiban", "akurasi", "kelengkapan", "verifikasi", "kualitas_data"]
+  },
+  {
+    "id": 47,
+    "text": "Pasal 30 (1–2): Pengendali wajib memperbarui dan/atau memperbaiki kesalahan Data Pribadi paling lambat 3 x 24 jam sejak menerima permintaan, dan wajib memberitahukan hasilnya kepada Subjek Data Pribadi.",
+    "tags": ["kewajiban", "pembaruan_data", "batas_waktu", "pemberitahuan"]
+  },
+  {
+    "id": 48,
+    "text": "Pasal 31: Pengendali Data Pribadi wajib melakukan perekaman terhadap seluruh kegiatan pemrosesan Data Pribadi.",
+    "tags": ["kewajiban", "pencatatan", "rekam_jejak", "audit_trail"]
+  },
+  {
+    "id": 49,
+    "text": "Pasal 32 (1–2): Pengendali Data Pribadi wajib memberikan akses kepada Subjek terhadap Data Pribadi yang diproses beserta rekam jejak pemrosesan paling lambat 3 x 24 jam sejak menerima permintaan.",
+    "tags": ["kewajiban", "hak_akses", "batas_waktu", "rekam_jejak"]
+  },
+  {
+    "id": 50,
+    "text": "Pasal 33: Pengendali Data Pribadi wajib menolak memberikan akses perubahan terhadap Data Pribadi kepada Subjek dalam hal: membahayakan keamanan/kesehatan fisik/mental Subjek atau orang lain; berdampak pada pengungkapan Data Pribadi orang lain; dan/atau bertentangan dengan kepentingan pertahanan dan keamanan nasional.",
+    "tags": ["pembatasan_akses", "keamanan", "kerahasiaan", "kepentingan_nasional"]
+  },
+  {
+    "id": 51,
+    "text": "Pasal 34 (1–3): Pengendali wajib melakukan penilaian dampak Pelindungan Data Pribadi jika pemrosesan memiliki potensi risiko tinggi, meliputi: keputusan otomatis dengan akibat hukum; data spesifik; skala besar; evaluasi/pemantauan sistematis; pencocokan/penggabungan data; penggunaan teknologi baru; dan/atau pemrosesan yang membatasi hak Subjek. Ketentuan lebih lanjut diatur PP.",
+    "tags": ["penilaian_dampak", "DPIA", "risiko_tinggi", "automated_decision", "data_spesifik"]
+  },
+  {
+    "id": 52,
+    "text": "Pasal 35: Pengendali Data Pribadi wajib melindungi dan memastikan keamanan Data Pribadi yang diprosesnya, dengan: menyusun dan menerapkan langkah teknis operasional; dan menentukan tingkat keamanan Data Pribadi dengan memperhatikan sifat dan risiko Data Pribadi.",
+    "tags": ["kewajiban", "keamanan_data", "langkah_teknis", "manajemen_risiko"]
+  },
+  {
+    "id": 53,
+    "text": "Pasal 36: Dalam melakukan pemrosesan Data Pribadi, Pengendali Data Pribadi wajib menjaga kerahasiaan Data Pribadi.",
+    "tags": ["kewajiban", "kerahasiaan", "confidentiality"]
+  },
+  {
+    "id": 54,
+    "text": "Pasal 37: Pengendali Data Pribadi wajib melakukan pengawasan terhadap setiap pihak yang terlibat dalam pemrosesan Data Pribadi di bawah kendali Pengendali Data Pribadi.",
+    "tags": ["kewajiban", "pengawasan", "tanggung_jawab_pengendali"]
+  },
+  {
+    "id": 55,
+    "text": "Pasal 38: Pengendali Data Pribadi wajib melindungi Data Pribadi dari pemrosesan yang tidak sah.",
+    "tags": ["kewajiban", "perlindungan", "pemrosesan_tidak_sah"]
+  },
+  {
+    "id": 56,
+    "text": "Pasal 39 (1–3): Pengendali Data Pribadi wajib mencegah Data Pribadi diakses secara tidak sah dengan menggunakan sistem keamanan dan memproses Data Pribadi menggunakan sistem elektronik secara andal, aman, dan bertanggung jawab, sesuai ketentuan peraturan perundang-undangan.",
+    "tags": ["kewajiban", "keamanan_sistem", "akses_tidak_sah", "sistem_elektronik"]
+  },
+  {
+    "id": 57,
+    "text": "Pasal 40 (1–2): Pengendali wajib menghentikan pemrosesan Data Pribadi dalam hal Subjek menarik kembali persetujuan paling lambat 3 x 24 jam sejak menerima permintaan penarikan.",
+    "tags": ["kewajiban", "penghentian_pemrosesan", "penarikan_persetujuan", "batas_waktu"]
+  },
+  {
+    "id": 58,
+    "text": "Pasal 41 (1–3): Pengendali wajib melakukan penundaan dan pembatasan pemrosesan paling lambat 3 x 24 jam. Pengecualian berlaku jika ada ketentuan perundang-undangan yang melarang, dapat membahayakan keselamatan pihak lain, atau Subjek terikat perjanjian tertulis. Pengendali wajib memberitahukan kepada Subjek.",
+    "tags": ["kewajiban", "pembatasan_pemrosesan", "pengecualian", "pemberitahuan"]
+  },
+  {
+    "id": 59,
+    "text": "Pasal 42 (1–2): Pengendali wajib mengakhiri pemrosesan Data Pribadi dalam hal: telah mencapai masa retensi; tujuan pemrosesan telah tercapai; atau terdapat permintaan dari Subjek. Pengakhiran dilakukan sesuai ketentuan peraturan perundang-undangan.",
+    "tags": ["kewajiban", "pengakhiran_pemrosesan", "masa_retensi", "tujuan_pemrosesan"]
+  },
+  {
+    "id": 60,
+    "text": "Pasal 43 (1–2): Pengendali wajib menghapus Data Pribadi dalam hal: tidak lagi diperlukan; Subjek menarik kembali persetujuan; terdapat permintaan Subjek; atau Data Pribadi diperoleh/diproses secara melawan hukum. Penghapusan dilakukan sesuai ketentuan peraturan perundang-undangan.",
+    "tags": ["kewajiban", "penghapusan_data", "right_to_erasure", "melawan_hukum"]
+  },
+  {
+    "id": 61,
+    "text": "Pasal 44 (1–2): Pengendali wajib memusnahkan Data Pribadi dalam hal: habis masa retensinya berdasarkan jadwal retensi arsip; terdapat permintaan Subjek; tidak berkaitan dengan penyelesaian proses hukum; dan/atau diperoleh/diproses secara melawan hukum. Pemusnahan dilakukan sesuai ketentuan peraturan perundang-undangan.",
+    "tags": ["kewajiban", "pemusnahan_data", "masa_retensi", "arsip"]
+  },
+  {
+    "id": 62,
+    "text": "Pasal 45: Pengendali Data Pribadi wajib memberitahukan penghapusan dan/atau pemusnahan Data Pribadi kepada Subjek Data Pribadi.",
+    "tags": ["kewajiban", "pemberitahuan", "penghapusan_data", "pemusnahan_data"]
+  },
+  {
+    "id": 63,
+    "text": "Pasal 46 (1–3): Dalam hal terjadi kegagalan Pelindungan Data Pribadi, Pengendali wajib menyampaikan pemberitahuan tertulis paling lambat 3 x 24 jam kepada Subjek dan lembaga. Pemberitahuan minimal memuat: data yang terungkap; kapan dan bagaimana terungkap; dan upaya penanganan/pemulihan. Dalam hal tertentu, Pengendali wajib memberitahukan kepada masyarakat.",
+    "tags": ["kegagalan_pelindungan", "data_breach", "pemberitahuan", "batas_waktu", "pemulihan"]
+  },
+  {
+    "id": 64,
+    "text": "Pasal 47: Pengendali Data Pribadi wajib bertanggung jawab atas pemrosesan Data Pribadi dan menunjukkan pertanggungjawaban dalam pemenuhan kewajiban pelaksanaan prinsip Pelindungan Data Pribadi.",
+    "tags": ["kewajiban", "akuntabilitas", "pertanggungjawaban", "prinsip_pelindungan"]
+  },
+  {
+    "id": 65,
+    "text": "Pasal 48 (1–5): Pengendali berbentuk badan hukum yang melakukan penggabungan, pemisahan, pengambilalihan, peleburan, atau pembubaran wajib menyampaikan pemberitahuan pengalihan Data Pribadi kepada Subjek, sebelum dan sesudah aksi korporasi. Penyimpanan, transfer, penghapusan, atau pemusnahan Data Pribadi saat pembubaran dilakukan sesuai peraturan dan diberitahukan kepada Subjek. Ketentuan lebih lanjut diatur PP.",
+    "tags": ["aksi_korporasi", "pengalihan_data", "pemberitahuan", "pembubaran", "penggabungan"]
+  },
+  {
+    "id": 66,
+    "text": "Pasal 49: Pengendali Data Pribadi dan/atau Prosesor Data Pribadi wajib melaksanakan perintah lembaga dalam rangka penyelenggaraan Pelindungan Data Pribadi sesuai dengan Undang-Undang ini.",
+    "tags": ["kewajiban", "kepatuhan_lembaga", "perintah_regulator"]
+  },
+  {
+    "id": 67,
+    "text": "Pasal 50 (1–2): Kewajiban Pengendali Data Pribadi (Pasal 30, 32, 36, 42, 43 huruf a–c, 44 huruf b, 45, 46 huruf a) dikecualikan untuk: kepentingan pertahanan dan keamanan nasional; penegakan hukum; kepentingan umum penyelenggaraan negara; atau pengawasan sektor jasa keuangan. Pengecualian dilaksanakan hanya dalam rangka pelaksanaan ketentuan Undang-Undang.",
+    "tags": ["pengecualian_kewajiban", "keamanan_nasional", "penegakan_hukum", "keuangan"]
+  },
+  {
+    "id": 68,
+    "text": "Pasal 51 (1–6): Prosesor wajib memproses Data Pribadi berdasarkan perintah Pengendali. Pemrosesan termasuk tanggung jawab Pengendali. Prosesor dapat melibatkan Prosesor lain dengan persetujuan tertulis Pengendali. Jika Prosesor memproses di luar perintah Pengendali, menjadi tanggung jawab Prosesor.",
+    "tags": ["kewajiban_prosesor", "tanggung_jawab", "sub_prosesor", "perintah_pengendali"]
+  },
+  {
+    "id": 69,
+    "text": "Pasal 52: Kewajiban Pengendali (Pasal 29, 31, 35, 36, 37, 38, 39) berlaku juga terhadap Prosesor Data Pribadi.",
+    "tags": ["kewajiban_prosesor", "akurasi", "keamanan", "pengawasan"]
+  },
+  {
+    "id": 70,
+    "text": "Pasal 53 (1–3): Pengendali dan Prosesor wajib menunjuk pejabat atau petugas yang melaksanakan fungsi Pelindungan Data Pribadi (DPO) dalam hal: pemrosesan untuk pelayanan publik; pemantauan sistematis Data Pribadi skala besar; atau pemrosesan data spesifik skala besar/data terkait tindak pidana. DPO ditunjuk berdasarkan profesionalitas dan pengetahuan hukum, dapat berasal dari dalam atau luar organisasi.",
+    "tags": ["DPO", "pejabat_pelindungan_data", "kewajiban", "pelayanan_publik", "kompetensi"]
+  },
+  {
+    "id": 71,
+    "text": "Pasal 54 (1–3): DPO bertugas paling sedikit: menginformasikan dan memberi saran kepatuhan; memantau kepatuhan; memberi saran penilaian dampak dan memantau kinerja; serta berkoordinasi sebagai narahubung. Dalam pelaksanaan tugas, DPO mempertimbangkan sifat, ruang lingkup, konteks, dan tujuan pemrosesan. Ketentuan lebih lanjut diatur PP.",
+    "tags": ["tugas_DPO", "kepatuhan", "penilaian_dampak", "narahubung"]
+  },
+  {
+    "id": 72,
+    "text": "BAB VII - TRANSFER DATA PRIBADI. Pasal 55 (1–2): Pengendali dapat melakukan transfer Data Pribadi kepada Pengendali lain dalam wilayah hukum Negara Republik Indonesia. Kedua pihak wajib melakukan Pelindungan Data Pribadi sesuai Undang-Undang ini.",
+    "tags": ["transfer_data", "dalam_negeri", "kewajiban_perlindungan"]
+  },
+  {
+    "id": 73,
+    "text": "Pasal 56 (1–5): Pengendali dapat melakukan transfer Data Pribadi ke luar negeri jika negara tujuan memiliki tingkat pelindungan yang setara atau lebih tinggi. Jika tidak terpenuhi, wajib memastikan perlindungan memadai dan mengikat. Jika keduanya tidak terpenuhi, wajib mendapat persetujuan Subjek. Ketentuan lebih lanjut diatur PP.",
+    "tags": ["transfer_data_internasional", "cross_border_transfer", "adequacy", "persetujuan", "negara_tujuan"]
+  },
+  {
+    "id": 74,
+    "text": "BAB VIII - SANKSI ADMINISTRATIF. Pasal 57 (1–5): Pelanggaran terhadap ketentuan yang disebut dalam pasal ini dikenai sanksi administratif berupa: peringatan tertulis; penghentian sementara kegiatan pemrosesan; penghapusan atau pemusnahan Data Pribadi; dan/atau denda administratif. Denda paling tinggi 2% dari pendapatan tahunan. Penjatuhan sanksi diberikan oleh lembaga. Ketentuan lebih lanjut diatur PP.",
+    "tags": ["sanksi_administratif", "denda", "peringatan", "penghentian_kegiatan", "regulator"]
+  },
+  {
+    "id": 75,
+    "text": "BAB IX - KELEMBAGAAN. Pasal 58 (1–5): Pemerintah berperan dalam penyelenggaraan Pelindungan Data Pribadi yang dilaksanakan oleh lembaga. Lembaga ditetapkan oleh dan bertanggung jawab kepada Presiden. Ketentuan lebih lanjut diatur dengan Peraturan Presiden.",
+    "tags": ["kelembagaan", "lembaga_pengawas", "presiden", "penyelenggaraan"]
+  },
+  {
+    "id": 76,
+    "text": "Pasal 59: Lembaga melaksanakan: (a) perumusan dan penetapan kebijakan dan strategi; (b) pengawasan penyelenggaraan; (c) penegakan hukum administratif; dan (d) fasilitasi penyelesaian sengketa di luar pengadilan.",
+    "tags": ["fungsi_lembaga", "kebijakan", "pengawasan", "penegakan_hukum", "penyelesaian_sengketa"]
+  },
+  {
+    "id": 77,
+    "text": "Pasal 60: Lembaga berwenang antara lain: merumuskan kebijakan; melakukan pengawasan kepatuhan; menjatuhkan sanksi administratif; membantu aparat penegak hukum; bekerja sama dengan lembaga negara lain; melakukan penilaian transfer data ke luar negeri; memberikan perintah tindak lanjut; mempublikasikan hasil pengawasan; menerima aduan/laporan; melakukan pemeriksaan dan penelusuran; memanggil pihak terkait; meminta keterangan dan dokumen; memanggil ahli; memeriksa sistem elektronik; dan meminta bantuan hukum kepada kejaksaan.",
+    "tags": ["kewenangan_lembaga", "pengawasan", "sanksi", "investigasi", "kerja_sama_internasional"]
+  },
+  {
+    "id": 78,
+    "text": "Pasal 61: Ketentuan mengenai tata cara pelaksanaan wewenang lembaga sebagaimana dimaksud dalam Pasal 60 diatur dalam Peraturan Pemerintah.",
+    "tags": ["kelembagaan", "tata_cara", "peraturan_pemerintah"]
+  },
+  {
+    "id": 79,
+    "text": "BAB X - KERJA SAMA INTERNASIONAL. Pasal 62 (1–2): Kerja sama internasional dilakukan oleh Pemerintah dengan pemerintah negara lain atau Organisasi Internasional terkait Pelindungan Data Pribadi, dilaksanakan sesuai ketentuan peraturan perundang-undangan dan prinsip hukum internasional.",
+    "tags": ["kerja_sama_internasional", "pemerintah", "hukum_internasional"]
+  },
+  {
+    "id": 80,
+    "text": "BAB XI - PARTISIPASI MASYARAKAT. Pasal 63 (1–2): Masyarakat dapat berperan langsung maupun tidak langsung dalam mendukung terselenggaranya Pelindungan Data Pribadi melalui pendidikan, pelatihan, advokasi, sosialisasi, dan/atau pengawasan sesuai ketentuan peraturan perundang-undangan.",
+    "tags": ["partisipasi_masyarakat", "pendidikan", "advokasi", "sosialisasi", "pengawasan"]
+  },
+  {
+    "id": 81,
+    "text": "BAB XII - PENYELESAIAN SENGKETA DAN HUKUM ACARA. Pasal 64 (1–4): Penyelesaian sengketa Pelindungan Data Pribadi dilakukan melalui arbitrase, pengadilan, atau lembaga penyelesaian sengketa alternatif. Hukum acara dilaksanakan berdasarkan hukum acara yang berlaku. Alat bukti mencakup alat bukti umum dan informasi/dokumen elektronik. Dalam hal diperlukan, persidangan dilakukan secara tertutup.",
+    "tags": ["penyelesaian_sengketa", "arbitrase", "pengadilan", "hukum_acara", "alat_bukti", "sidang_tertutup"]
+  },
+  {
+    "id": 82,
+    "text": "BAB XIII - LARANGAN DALAM PENGGUNAAN DATA PRIBADI. Pasal 65 (1–3): Setiap Orang dilarang secara melawan hukum: (1) memperoleh atau mengumpulkan Data Pribadi bukan miliknya untuk menguntungkan diri sendiri/orang lain yang merugikan Subjek; (2) mengungkapkan Data Pribadi bukan miliknya; (3) menggunakan Data Pribadi bukan miliknya.",
+    "tags": ["larangan", "pengumpulan_ilegal", "pengungkapan_ilegal", "penggunaan_ilegal"]
+  },
+  {
+    "id": 83,
+    "text": "Pasal 66: Setiap Orang dilarang membuat Data Pribadi palsu atau memalsukan Data Pribadi dengan maksud untuk menguntungkan diri sendiri atau orang lain yang dapat mengakibatkan kerugian bagi orang lain.",
+    "tags": ["larangan", "pemalsuan_data", "data_palsu", "kerugian"]
+  },
+  {
+    "id": 84,
+    "text": "BAB XIV - KETENTUAN PIDANA. Pasal 67 (1): Pelanggaran Pasal 65 ayat (1) — memperoleh/mengumpulkan Data Pribadi secara melawan hukum — dipidana penjara paling lama 5 tahun dan/atau denda paling banyak Rp5.000.000.000,00.",
+    "tags": ["ketentuan_pidana", "pidana_penjara", "denda", "pengumpulan_ilegal"]
+  },
+  {
+    "id": 85,
+    "text": "Pasal 67 (2): Pelanggaran Pasal 65 ayat (2) — mengungkapkan Data Pribadi bukan miliknya secara melawan hukum — dipidana penjara paling lama 4 tahun dan/atau denda paling banyak Rp4.000.000.000,00.",
+    "tags": ["ketentuan_pidana", "pidana_penjara", "denda", "pengungkapan_ilegal"]
+  },
+  {
+    "id": 86,
+    "text": "Pasal 67 (3): Pelanggaran Pasal 65 ayat (3) — menggunakan Data Pribadi bukan miliknya secara melawan hukum — dipidana penjara paling lama 5 tahun dan/atau denda paling banyak Rp5.000.000.000,00.",
+    "tags": ["ketentuan_pidana", "pidana_penjara", "denda", "penggunaan_ilegal"]
+  },
+  {
+    "id": 87,
+    "text": "Pasal 68: Membuat Data Pribadi palsu atau memalsukan Data Pribadi (Pasal 66) dipidana penjara paling lama 6 tahun dan/atau denda paling banyak Rp6.000.000.000,00.",
+    "tags": ["ketentuan_pidana", "pidana_penjara", "denda", "pemalsuan_data"]
+  },
+  {
+    "id": 88,
+    "text": "Pasal 69: Selain pidana sebagaimana dimaksud Pasal 67 dan 68, dapat dijatuhi pidana tambahan berupa perampasan keuntungan dan/atau harta kekayaan dari tindak pidana dan pembayaran ganti kerugian.",
+    "tags": ["pidana_tambahan", "perampasan_aset", "ganti_kerugian"]
+  },
+  {
+    "id": 89,
+    "text": "Pasal 70 (1–4): Jika tindak pidana dilakukan oleh Korporasi, pidana dapat dijatuhkan kepada pengurus, pemegang kendali, pemberi perintah, pemilik manfaat, dan/atau Korporasi. Pidana terhadap Korporasi hanya pidana denda, paling banyak 10 kali dari maksimal denda yang diancamkan. Korporasi juga dapat dijatuhi pidana tambahan: perampasan aset; pembekuan usaha; pelarangan permanen; penutupan tempat usaha; kewajiban yang dilalaikan; ganti kerugian; pencabutan izin; dan/atau pembubaran Korporasi.",
+    "tags": ["pertanggungjawaban_korporasi", "pidana_korporasi", "denda", "pidana_tambahan", "pembubaran"]
+  },
+  {
+    "id": 90,
+    "text": "Pasal 71 (1–5): Terpidana diberi waktu 1 bulan sejak putusan berkekuatan hukum tetap untuk membayar denda, yang dapat diperpanjang 1 bulan. Jika tidak dibayar, harta kekayaan dapat disita dan dilelang oleh jaksa. Jika tidak cukup, denda diganti pidana penjara. Lama pidana pengganti ditentukan hakim dalam putusan.",
+    "tags": ["pembayaran_denda", "eksekusi", "penyitaan", "pidana_pengganti", "jangka_waktu"]
+  },
+  {
+    "id": 91,
+    "text": "Pasal 72 (1–2): Jika penyitaan dan pelelangan terhadap Korporasi tidak cukup untuk melunasi denda, Korporasi dikenakan pembekuan sebagian atau seluruh kegiatan usaha paling lama 5 tahun. Lama pembekuan ditentukan hakim dalam putusan.",
+    "tags": ["pembekuan_korporasi", "pidana_pengganti", "eksekusi", "jangka_waktu"]
+  },
+  {
+    "id": 92,
+    "text": "Pasal 73: Ketentuan Pasal 71 dan 72 juga berlaku dalam hal penjatuhan pidana tambahan berupa pembayaran ganti kerugian.",
+    "tags": ["pidana_tambahan", "ganti_kerugian", "eksekusi"]
+  },
+  {
+    "id": 93,
+    "text": "BAB XV - KETENTUAN PERALIHAN. Pasal 74: Pada saat Undang-Undang ini mulai berlaku, Pengendali Data Pribadi, Prosesor Data Pribadi, dan pihak lain yang terkait wajib menyesuaikan dengan ketentuan Undang-Undang ini paling lama 2 tahun sejak diundangkan.",
+    "tags": ["ketentuan_peralihan", "masa_transisi", "penyesuaian", "batas_waktu"]
+  },
+  {
+    "id": 94,
+    "text": "Pasal 75: Pada saat Undang-Undang ini mulai berlaku, semua ketentuan peraturan perundang-undangan yang mengatur mengenai Pelindungan Data Pribadi dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Undang-Undang ini.",
+    "tags": ["ketentuan_peralihan", "peraturan_lama", "harmonisasi_hukum"]
+  },
+  {
+    "id": 95,
+    "text": "BAB XVI - KETENTUAN PENUTUP. Pasal 76: Undang-Undang ini mulai berlaku pada tanggal diundangkan. Disahkan di Jakarta pada tanggal 17 Oktober 2022 oleh Presiden Joko Widodo. Diundangkan oleh Menteri Sekretaris Negara Pratikno. Lembaran Negara Republik Indonesia Tahun 2022 Nomor 196.",
+    "tags": ["ketentuan_penutup", "berlaku_sejak", "pengesahan", "pengundangan", "lembaran_negara"]
+  }
+]

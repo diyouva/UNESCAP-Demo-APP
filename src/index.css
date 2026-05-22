@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --un-blue: #009EDB;
+  --un-dark: #00405E;
+  --un-light: #4DA6CC;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #F5F8FA;
+  color: #1A1A2E;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+}
+
+.custom-scrollbar::-webkit-scrollbar { width: 6px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+.custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+@keyframes cite-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(0, 158, 219, 0.4); }
+  70%  { box-shadow: 0 0 0 8px rgba(0, 158, 219, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 158, 219, 0); }
+}
+
+.cite-highlight {
+  animation: cite-pulse 1.5s ease-in-out 2;
+  border-left: 4px solid #009EDB !important;
+  background-color: rgba(0, 158, 219, 0.08) !important;
+}
+
+.chat-message p { margin-bottom: 0.5rem; }
+.chat-message ul, .chat-message ol { margin-left: 1.25rem; margin-bottom: 0.5rem; }
+.chat-message li { margin-bottom: 0.25rem; }
+.chat-message strong { font-weight: 600; }
